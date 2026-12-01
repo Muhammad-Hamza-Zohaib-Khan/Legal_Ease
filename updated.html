@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="LegalEase - Prepare legal documents online for free and connect with authorized professionals.">
+    <title>LegalEase — Legal Documents Made Simple</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:wght@400;700&display=swap">
+    <link rel="stylesheet" href="updated.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+    
+    <script src="ghi.js" defer></script>
+
+    <style>
+        /* LegalEase payment section */
+        .payment-section {
+            margin: 22px 0;
+            padding: 20px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+        }
+        .payment-section h3 {
+            color: #0f2c59;
+            margin: 0 0 8px;
+        }
+        .payment-intro, .payment-note {
+            color: #475569;
+            line-height: 1.6;
+        }
+        .payment-instructions {
+            padding: 15px;
+            margin: 15px 0;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+        }
+        .payment-instructions h4 {
+            color: #1e40af;
+            margin: 0 0 10px;
+        }
+        .payment-instructions p {
+            margin: 7px 0;
+            overflow-wrap: anywhere;
+        }
+        .payment-note {
+            font-size: 0.85rem;
+            margin-bottom: 0;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="navbar" id="topHeader">
+        <nav class="container nav-container" aria-label="Primary navigation">
+            <a href="#home" class="logo" aria-label="LegalEase Home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3v18"></path>
+                        <path d="M5 7h14"></path>
+                        <path d="M3 13l2-6 2 6a2 2 0 0 1-4 0z"></path>
+                        <path d="M17 13l2-6 2 6a2 2 0 0 1-4 0z"></path>
+                        <path d="M8 21h8"></path>
+                    </svg>
+                </span>
+                <span class="logo-text">Legal<span>Ease</span></span>
+            </a>
+
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"
+                aria-expanded="false" aria-controls="navLinks">
+                <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#documents" class="nav-link">Documents</a></li>
+                <li><a href="#workspace" class="nav-link">Generator</a></li>
+                <li><a href="#professionals" class="nav-link">Professionals</a></li>
+                <li><a href="#request-tracking" class="nav-link">Track Request</a></li>
+                <li><a href="#dashboards" class="nav-link">Dashboard</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="mobile-auth-slot" id="mobileAuthSlot">
+                    <a href="#login" class="btn btn-outline btn-sm auth-jump-btn" data-auth-mode="loginPanel">Login</a>
+                    <a href="#login" class="btn btn-primary btn-sm auth-jump-btn"
+                        data-auth-mode="registerPanel">Register</a>
+                </li>
+            </ul>
+
+            <div class="nav-buttons" id="authNav">
+                <a href="#login" class="btn btn-outline auth-jump-btn" data-auth-mode="loginPanel">Login</a>
+                <a href="#login" class="btn btn-primary auth-jump-btn" data-auth-mode="registerPanel">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero-section">
+            <div class="hero-pattern" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">
+                        <span class="badge-dot" aria-hidden="true"></span>
+                        100% Free Guided Document Generation
+                    </span>
+                    <h2>Legal Documents Made Simple, Accurate &amp; Accessible</h2>
+                    <p class="hero-lead">
+                        Prepare affidavits, student undertakings, and statutory declarations online through validated
+                        guided forms—completely free. Need an official stamp or signature? Connect with verified,
+                        authorized legal professionals in one place.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#workspace" class="btn btn-primary btn-lg">
+                            Create Your Document
+                            <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="#login" class="btn btn-hero-secondary btn-lg auth-jump-btn"
+                            data-auth-mode="loginPanel">
+                            Role Login (User / Lawyer / Admin)
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics" aria-label="Platform highlights">
+                        <div class="metric-item">
+                            <strong>4+</strong>
+                            <span>Guided Templates</span>
+                        </div>
+                        <div class="metric-divider" aria-hidden="true"></div>
+                        <div class="metric-item">
+                            <strong>Rs. 0</strong>
+                            <span>PDF Export Cost</span>
+                        </div>
+                        <div class="metric-divider" aria-hidden="true"></div>
+                        <div class="metric-item">
+                            <strong>Bar-Verified</strong>
+                            <span>Attestation Network</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="Quick Start Guide">
+                    <div class="hero-card-header">
+                        <h3>Quick Start Workflow</h3>
+                        <span class="hero-card-pill">4 Simple Steps</span>
+                    </div>
+                    <ol class="quick-steps">
+                        <li>
+                            <span class="step-num">1</span>
+                            <div>
+                                <strong>Pick a Template</strong>
+                                <p>Affidavit, Student Undertaking, Declaration, or Scholarship form.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">2</span>
+                            <div>
+                                <strong>Fill Guided Form</strong>
+                                <p>Real-time CNIC formatting, validation, and instant live preview.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">3</span>
+                            <div>
+                                <strong>Download Free PDF</strong>
+                                <p>Export A4 print-ready documents or print straight from browser.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">4</span>
+                            <div>
+                                <strong>Optional Attestation</strong>
+                                <p>Request review &amp; stamp from a Bar-verified lawyer and track status.</p>
+                            </div>
+                        </li>
+                    </ol>
+                    <div class="disclaimer-mini">
+                        <strong>Notice:</strong> LegalEase prepares templates free of charge. Official attestation is
+                        performed strictly by credential-verified legal professionals.
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Document Library -->
+        <section id="documents" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Template Catalog</span>
+                    <h2>Document Library</h2>
+                    <p>Select a predefined legal or academic template below to open its guided preparation workspace.
+                    </p>
+                    <div class="library-controls">
+                        <div class="search-bar">
+                            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="search" id="docSearchInput" aria-label="Search document templates"
+                                placeholder="Search templates (e.g., Affidavit, Scholarship, Undertaking, CNIC)...">
+                        </div>
+                        <div class="filter-pills" role="group" aria-label="Filter templates by category">
+                            <button type="button" class="filter-pill active" data-filter="all">All Templates</button>
+                            <button type="button" class="filter-pill" data-filter="affidavit">Affidavits</button>
+                            <button type="button" class="filter-pill" data-filter="undertaking">Academic</button>
+                            <button type="button" class="filter-pill" data-filter="declaration">Declarations</button>
+                            <button type="button" class="filter-pill" data-filter="student">Scholarships</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-4 doc-grid" id="docLibraryGrid">
+                    <article class="card doc-card" data-category="affidavit">
+                        <div class="doc-card-top">
+                            <div class="doc-card-meta">
+                                <span class="tag tag-green">Judicial Stamp</span>
+                                <span class="time-est">~2 min</span>
+                            </div>
+                            <h3>General Affidavit</h3>
+                            <p>Prepare a sworn statement on Judicial Stamp Paper format for official, personal, or
+                                departmental submission.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-block select-template-btn"
+                            data-target="affidavit-form">Use Affidavit Template</button>
+                    </article>
+
+                    <article class="card doc-card" data-category="undertaking">
+                        <div class="doc-card-top">
+                            <div class="doc-card-meta">
+                                <span class="tag">Academic</span>
+                                <span class="time-est">~2 min</span>
+                            </div>
+                            <h3>Student Undertaking</h3>
+                            <p>Prepare institutional undertaking documents for university admissions, hostel allotment,
+                                and conduct.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-block select-template-btn"
+                            data-target="undertaking-form">Use Undertaking Template</button>
+                    </article>
+
+                    <article class="card doc-card" data-category="declaration">
+                        <div class="doc-card-top">
+                            <div class="doc-card-meta">
+                                <span class="tag tag-amber">Statutory</span>
+                                <span class="time-est">~2 min</span>
+                            </div>
+                            <h3>Official Declaration</h3>
+                            <p>Prepare formal personal, residence, income, or non-employment statutory declarations.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-block select-template-btn"
+                            data-target="declaration-form">Use Declaration Template</button>
+                    </article>
+
+                    <article class="card doc-card" data-category="student">
+                        <div class="doc-card-top">
+                            <div class="doc-card-meta">
+                                <span class="tag tag-purple">Scholarships</span>
+                                <span class="time-est">~2 min</span>
+                            </div>
+                            <h3>Scholarship &amp; Fee Document</h3>
+                            <p>Prepare verified educational statements for need-based financial aid, merit scholarships,
+                                and fee concessions.</p>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-block select-template-btn"
+                            data-target="student-form">Use Student Template</button>
+                    </article>
+                </div>
+
+                <div id="docSearchEmpty" class="empty-state hidden">
+                    <p>No document templates matched your search or filter.</p>
+                    <button type="button" id="resetDocFiltersBtn" class="btn btn-outline btn-sm">Reset Filters</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Workspace -->
+        <section id="workspace" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Interactive Studio</span>
+                    <h2>Document Generator &amp; Live Preview</h2>
+                    <p>Complete the guided form on the left—your formatted legal document updates in real time on the
+                        right.</p>
+                </div>
+
+                <div class="tab-bar workspace-tabs" role="tablist" aria-label="Document templates">
+                    <button type="button" class="tab-btn active" role="tab" aria-selected="true"
+                        data-form="affidavit-form">General Affidavit</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false"
+                        data-form="undertaking-form">Student Undertaking</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false"
+                        data-form="declaration-form">Official Declaration</button>
+                    <button type="button" class="tab-btn" role="tab" aria-selected="false"
+                        data-form="student-form">Scholarship Document</button>
+                </div>
+
+                <div class="workspace-grid">
+                    <div class="forms-container card">
+                        <div class="form-panel-toolbar">
+                            <span class="toolbar-hint">All fields marked <strong>*</strong> are required</span>
+                            <div class="toolbar-actions">
+                                <button type="button" id="fillSampleDocBtn" class="btn btn-ghost btn-xs">Fill
+                                    Sample</button>
+                                <button type="button" id="clearDocFormBtn" class="btn btn-ghost btn-xs">Clear</button>
+                            </div>
+                        </div>
+
+                        <!-- 1. Affidavit Form -->
+                        <div id="affidavit-form" class="doc-form-panel active" role="tabpanel">
+                            <h3>Affidavit Details</h3>
+                            <form id="formAffidavit" novalidate>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="affidavit-name">Full Name *</label>
+                                        <input type="text" id="affidavit-name" name="fullName"
+                                            placeholder="e.g., Muhammad Hamza" autocomplete="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="affidavit-father">Father's Name *</label>
+                                        <input type="text" id="affidavit-father" name="fatherName"
+                                            placeholder="Father's full name" required>
+                                    </div>
+                                </div>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="affidavit-cnic">CNIC Number *</label>
+                                        <input type="text" id="affidavit-cnic" name="cnic" class="cnic-input"
+                                            placeholder="38302-1234567-1" pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}"
+                                            maxlength="15" inputmode="numeric" title="Format: 12345-1234567-1" required>
+                                        <small class="field-hint">Auto-formatted as XXXXX-XXXXXXX-X</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="affidavit-date">Date *</label>
+                                        <input type="date" id="affidavit-date" name="date" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="affidavit-address">Residential Address *</label>
+                                    <textarea id="affidavit-address" name="address" rows="2"
+                                        placeholder="House / Street, City, District" autocomplete="street-address"
+                                        required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="affidavit-purpose">Statement / Purpose of Affidavit *</label>
+                                    <textarea id="affidavit-purpose" name="purpose" rows="4"
+                                        placeholder="State the sworn facts clearly..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Generate &amp; Save
+                                    Affidavit</button>
+                            </form>
+                        </div>
+
+                        <!-- 2. Undertaking Form -->
+                        <div id="undertaking-form" class="doc-form-panel" role="tabpanel">
+                            <h3>Student Undertaking Details</h3>
+                            <form id="formUndertaking" novalidate>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="student-name">Student Name *</label>
+                                        <input type="text" id="student-name" name="studentName"
+                                            placeholder="e.g., Ayesha Khan" autocomplete="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="student-father">Father's Name *</label>
+                                        <input type="text" id="student-father" name="fatherName"
+                                            placeholder="Father's full name" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-institute">Institution Name *</label>
+                                    <input type="text" id="student-institute" name="institution"
+                                        placeholder="e.g., University of Mianwali" required>
+                                </div>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="student-program">Program / Roll Number *</label>
+                                        <input type="text" id="student-program" name="program"
+                                            placeholder="e.g., BSCS (BCS-F24-M45)" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="student-date">Date *</label>
+                                        <input type="date" id="student-date" name="date" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-purpose">Undertaking Terms / Purpose *</label>
+                                    <textarea id="student-purpose" name="purpose" rows="4"
+                                        placeholder="e.g., Provisional admission pending final result..."
+                                        required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Generate &amp; Save
+                                    Undertaking</button>
+                            </form>
+                        </div>
+
+                        <!-- 3. Declaration Form -->
+                        <div id="declaration-form" class="doc-form-panel" role="tabpanel">
+                            <h3>Declaration Details</h3>
+                            <form id="formDeclaration" novalidate>
+                                <div class="form-group">
+                                    <label for="declaration-name">Full Name *</label>
+                                    <input type="text" id="declaration-name" name="fullName"
+                                        placeholder="e.g., Bilal Ahmed" autocomplete="name" required>
+                                </div>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="declaration-cnic">CNIC Number *</label>
+                                        <input type="text" id="declaration-cnic" name="cnic" class="cnic-input"
+                                            placeholder="38302-1234567-1" pattern="[0-9]{5}-[0-9]{7}-[0-9]{1}"
+                                            maxlength="15" inputmode="numeric" title="Format: 12345-1234567-1" required>
+                                        <small class="field-hint">Auto-formatted as XXXXX-XXXXXXX-X</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="declaration-date">Date *</label>
+                                        <input type="date" id="declaration-date" name="date" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="declaration-address">Address *</label>
+                                    <textarea id="declaration-address" name="address" rows="2"
+                                        placeholder="Complete permanent or current address"
+                                        autocomplete="street-address" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="declaration-text">Declaration Details *</label>
+                                    <textarea id="declaration-text" name="declarationDetails" rows="4"
+                                        placeholder="State the official declaration details..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Generate &amp; Save
+                                    Declaration</button>
+                            </form>
+                        </div>
+
+                        <!-- 4. Student Form -->
+                        <div id="student-form" class="doc-form-panel" role="tabpanel">
+                            <h3>Scholarship &amp; Fee Document Details</h3>
+                            <form id="formStudent" novalidate>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="education-name">Full Name *</label>
+                                        <input type="text" id="education-name" name="fullName"
+                                            placeholder="Applicant's full name" autocomplete="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="education-father">Father's Name *</label>
+                                        <input type="text" id="education-father" name="fatherName"
+                                            placeholder="Father's full name" required>
+                                    </div>
+                                </div>
+                                <div class="form-row-2">
+                                    <div class="form-group">
+                                        <label for="education-institute">Institution *</label>
+                                        <input type="text" id="education-institute" name="institution"
+                                            placeholder="e.g., University of Mianwali" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="education-purpose">Document Purpose *</label>
+                                        <select id="education-purpose" name="purpose" required>
+                                            <option value="">Select Purpose</option>
+                                            <option value="Admission Verification">Admission Verification</option>
+                                            <option value="Scholarship Application">Need-Based / Merit Scholarship
+                                            </option>
+                                            <option value="Fee Concession">Fee Concession</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="education-date">Date *</label>
+                                    <input type="date" id="education-date" name="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="education-details">Additional Statement *</label>
+                                    <textarea id="education-details" name="details" rows="4"
+                                        placeholder="Explain family income, academic merit, or fee support justification..."
+                                        required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Generate &amp; Save Student
+                                    Document</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Live Preview -->
+                    <div id="document-preview" class="preview-wrapper card sticky-preview">
+                        <div class="preview-toolbar">
+                            <div class="preview-title-group">
+                                <h3>Live Document Preview</h3>
+                                <span id="previewFormatBadge" class="preview-format-pill">Judicial Stamp Style</span>
+                            </div>
+                            <span class="badge-free">FREE PDF</span>
+                        </div>
+
+                        <div class="paper-stage">
+                            <div id="printable-document" class="legal-paper affidavit-paper" aria-live="polite"></div>
+                        </div>
+
+                        <div class="preview-actions">
+                            <button type="button" id="downloadPdfBtn" class="btn btn-primary">Download PDF
+                                (Free)</button>
+                            <button type="button" id="printDocBtn" class="btn btn-secondary">Print Document</button>
+                            <a href="#attestation-request" id="requestAttestationLink" class="btn btn-outline">Request
+                                Attestation →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Account Portal -->
+        <section id="login" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Authentication</span>
+                    <h2>Account Portal</h2>
+                    <p>Log in or register as a Student/User, Authorized Legal Professional, or System Administrator.</p>
+                    <div class="tab-bar auth-tab-bar" role="tablist" aria-label="Account portal mode">
+                        <button type="button" class="tab-btn auth-tab-btn active" role="tab" aria-selected="true"
+                            data-target="loginPanel">Login</button>
+                        <button type="button" class="tab-btn auth-tab-btn" role="tab" aria-selected="false"
+                            data-target="registerPanel">Register / Signup</button>
+                    </div>
+                </div>
+
+                <div class="auth-container-wrapper">
+                    <!-- Login Panel -->
+                    <div id="loginPanel" class="auth-panel card active" role="tabpanel">
+                        <h3>Login to LegalEase</h3>
+                        <p class="sub-text">Select your account role to load your personal workspace.</p>
+
+                        <form id="loginForm" novalidate>
+                            <div class="form-group">
+                                <label for="login-role">Select Account Role *</label>
+                                <select id="login-role" name="role" required>
+                                    <option value="user">Student / Normal User</option>
+                                    <option value="professional">Authorized Legal Person (Lawyer / Notary)</option>
+                                    <option value="admin">System Administrator</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="login-email">Email Address *</label>
+                                <input type="email" id="login-email" name="email" placeholder="Enter your email"
+                                    autocomplete="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="login-password">Password *</label>
+                                <div class="password-field">
+                                    <input type="password" id="login-password" name="password"
+                                        placeholder="Enter your password" autocomplete="current-password" required>
+                                    <button type="button" class="toggle-password-btn" data-target="login-password"
+                                        aria-label="Show password">Show</button>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Login to Dashboard</button>
+                        </form>
+
+                        <div class="demo-credentials-box">
+                            <p><strong>Quick Demo Logins (Click to Auto-Fill &amp; Enter):</strong></p>
+                            <div class="demo-btn-group">
+                                <button type="button" class="btn btn-outline btn-sm quick-login-btn" data-role="user"
+                                    data-email="hamza.student@umw.edu.pk" data-name="Muhammad Hamza">Demo User</button>
+                                <button type="button" class="btn btn-outline btn-sm quick-login-btn"
+                                    data-role="professional" data-email="adv.tariq@legalease.pk"
+                                    data-name="Adv. Tariq Mahmood">Demo Lawyer</button>
+                                <button type="button" class="btn btn-outline btn-sm quick-login-btn" data-role="admin"
+                                    data-email="admin@legalease.pk" data-name="System Admin">Demo Admin</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Register Panel -->
+                    <div id="registerPanel" class="auth-panel card hidden" role="tabpanel">
+                        <h3>Create an Account</h3>
+                        <p class="sub-text">Register as a student/citizen or apply as an attesting legal professional.
+                        </p>
+
+                        <form id="registerForm" novalidate>
+                            <div class="form-group">
+                                <label for="register-role">Register As *</label>
+                                <select id="register-role" name="role" required>
+                                    <option value="user">Student / Normal User</option>
+                                    <option value="professional">Authorized Legal Person (Lawyer / Oath Commissioner)
+                                    </option>
+                                    <option value="admin">Administrator (Requires Invite Code)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-name">Full Name *</label>
+                                <input type="text" id="register-name" name="fullName"
+                                    placeholder="e.g., Muhammad Hamza Zohaib Khan" autocomplete="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-email">Email Address *</label>
+                                <input type="email" id="register-email" name="email" placeholder="name@example.com"
+                                    autocomplete="email" required>
+                            </div>
+
+                            <div class="form-group hidden" id="licenseFieldGroup">
+                                <label for="register-license">Bar Council License / Notary Reg. Number *</label>
+                                <input type="text" id="register-license" name="licenseNumber"
+                                    placeholder="e.g., PBC-12345">
+                            </div>
+
+                            <div class="form-group hidden" id="adminCodeGroup">
+                                <label for="register-admin-code">Admin Secret Code * (Demo Code: ADMIN2026)</label>
+                                <input type="password" id="register-admin-code" name="adminCode"
+                                    placeholder="Enter admin authorization code" autocomplete="off">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-password">Password *</label>
+                                <div class="password-field">
+                                    <input type="password" id="register-password" name="password"
+                                        placeholder="Create a strong password (min 6 chars)" minlength="6"
+                                        autocomplete="new-password" required>
+                                    <button type="button" class="toggle-password-btn" data-target="register-password"
+                                        aria-label="Show password">Show</button>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Create Account &amp; Login</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Role Workspaces -->
+        <section id="dashboards" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Command Center</span>
+                    <h2>Role-Based Workspaces</h2>
+                    <p id="activeSessionBanner" class="session-banner" aria-live="polite">
+                        Currently viewing in <strong>Guest Preview Mode</strong>. Log in above to load your personal
+                        workspace.
+                    </p>
+                    <div class="tab-bar" role="tablist" aria-label="Role dashboards">
+                        <button type="button" class="dash-tab-btn active" role="tab" aria-selected="true"
+                            data-dash="user-dashboard">User Dashboard</button>
+                        <button type="button" class="dash-tab-btn" role="tab" aria-selected="false"
+                            data-dash="professional-dashboard">Legal Attestor Dashboard</button>
+                        <button type="button" class="dash-tab-btn" role="tab" aria-selected="false"
+                            data-dash="admin-dashboard">Admin Dashboard</button>
+                    </div>
+                </div>
+
+                <!-- User Dashboard -->
+                <div id="user-dashboard" class="dash-panel active" role="tabpanel">
+                    <div class="grid-3 dash-stats-row">
+                        <div class="stat-card">
+                            <span class="stat-label">Saved Documents</span>
+                            <strong class="stat-value" id="userSavedCount">0</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Attestation Requests</span>
+                            <strong class="stat-value" id="userRequestsCount">0</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Total Fees Logged</span>
+                            <strong class="stat-value" id="userFeesTotal">Rs. 0</strong>
+                        </div>
+                    </div>
+
+                    <div class="grid-2 dash-detail-grid">
+                        <article class="card">
+                            <div class="card-head-inline">
+                                <h3>My Saved Documents</h3>
+                                <a href="#workspace" class="btn btn-outline btn-sm">+ Create New PDF</a>
+                            </div>
+                            <div id="savedDocsList" class="dash-list">
+                                <p class="muted-empty">No generated documents saved yet. Fill a template and click
+                                    "Generate &amp; Save" to store it here.</p>
+                            </div>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-head-inline">
+                                <h3>My Attestation Requests &amp; Receipts</h3>
+                                <a href="#attestation-request" class="btn btn-outline btn-sm">+ New Request</a>
+                            </div>
+                            <div id="userRequestsList" class="dash-list">
+                                <p class="muted-empty">No attestation requests submitted in this session yet.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Legal Attestor Dashboard -->
+                <div id="professional-dashboard" class="dash-panel" role="tabpanel">
+                    <div class="grid-3 dash-stats-row">
+                        <div class="stat-card">
+                            <span class="stat-label">Pending Review</span>
+                            <strong class="stat-value" id="proPendingCount">1</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Approved &amp; Stamped</span>
+                            <strong class="stat-value" id="proApprovedCount">1</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Credentials &amp; Fee</span>
+                            <strong class="stat-value stat-value-sm">Verified · Rs. 500</strong>
+                        </div>
+                    </div>
+
+                    <article class="card">
+                        <div class="card-head-inline">
+                            <div>
+                                <h3>Incoming Attestation Queue</h3>
+                                <p class="sub-text-tight">Approve &amp; stamp requests or flag corrections—updates
+                                    reflect live in Request Tracking.</p>
+                            </div>
+                            <span class="badge-verified"><span aria-hidden="true">✔</span> Bar Council Verified</span>
+                        </div>
+                        <div id="proQueueList" class="queue-list"></div>
+                    </article>
+                </div>
+
+                <!-- Admin Dashboard -->
+                <div id="admin-dashboard" class="dash-panel" role="tabpanel">
+                    <div class="grid-3 dash-stats-row">
+                        <div class="stat-card">
+                            <span class="stat-label">Verified Attestors</span>
+                            <strong class="stat-value" id="adminVerifiedProsCount">2</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Pending License Reviews</span>
+                            <strong class="stat-value" id="adminPendingProsCount">1</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">Platform Service Revenue</span>
+                            <strong class="stat-value" id="adminRevenueTotal">Rs. 300</strong>
+                        </div>
+                    </div>
+
+                    <div class="grid-3">
+                        <article class="card">
+                            <h3>Verify Legal Professionals</h3>
+                            <p id="adminPendingProText"><strong>1 Pending Officer:</strong> Muhammad Usman (Notary)
+                                awaiting Bar Council license verification.</p>
+                            <button type="button" class="btn btn-primary btn-sm" id="approveProDemoBtn">Approve Pending
+                                Lawyer</button>
+                        </article>
+                        <article class="card">
+                            <h3>Active Document Templates</h3>
+                            <p>4 verified templates published: General Affidavit, Student Undertaking, Official
+                                Declaration, and Scholarship Document.</p>
+                            <a href="#documents" class="btn btn-outline btn-sm">View Library</a>
+                        </article>
+                        <article class="card">
+                            <h3>Platform Fee Monitoring</h3>
+                            <p>Flat <strong>Rs. 100</strong> service charge per attestation request. Free PDF generation
+                                stays Rs. 0 for all students &amp; citizens.</p>
+                            <a href="#request-tracking" class="btn btn-outline btn-sm">Inspect Requests</a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professionals Directory -->
+        <section id="professionals" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Verified Network</span>
+                    <h2>Authorized Professionals Directory</h2>
+                    <p>Connect with credential-verified advocates and notaries authorized for document review and
+                        official attestation.</p>
+                </div>
+
+                <div class="grid-3 pro-grid">
+                    <article class="card pro-card">
+                        <div class="pro-header">
+                            <div class="pro-identity">
+                                <span class="pro-avatar" aria-hidden="true">TM</span>
+                                <div>
+                                    <h3>Adv. Tariq Mahmood</h3>
+                                    <span class="pro-license">License: PBC-48210</span>
+                                </div>
+                            </div>
+                            <span class="badge-verified"><span aria-hidden="true">✔</span> Verified</span>
+                        </div>
+                        <div class="pro-details">
+                            <p><strong>Authority:</strong> Advocate High Court / Oath Commissioner</p>
+                            <p><strong>Location:</strong> District Courts, Mianwali</p>
+                            <p><strong>Services:</strong> Affidavits, Undertakings, Declarations</p>
+                        </div>
+                        <div class="fee-box">
+                            <span>Professional Fee: <strong>Rs. 500</strong></span>
+                            <span>Platform: <strong>Rs. 100</strong></span>
+                        </div>
+                        <a href="#attestation-request" class="btn btn-primary btn-block select-pro-btn"
+                            data-pro="Adv. Tariq Mahmood" data-fee="500">Request Service</a>
+                    </article>
+
+                    <article class="card pro-card">
+                        <div class="pro-header">
+                            <div class="pro-identity">
+                                <span class="pro-avatar avatar-teal" aria-hidden="true">AS</span>
+                                <div>
+                                    <h3>Adv. Ayesha Siddiqui</h3>
+                                    <span class="pro-license">License: PBC-53904</span>
+                                </div>
+                            </div>
+                            <span class="badge-verified"><span aria-hidden="true">✔</span> Verified</span>
+                        </div>
+                        <div class="pro-details">
+                            <p><strong>Authority:</strong> Civil Lawyer &amp; Notary Public</p>
+                            <p><strong>Location:</strong> Sargodha / Mianwali</p>
+                            <p><strong>Services:</strong> Student Declarations, Legal Review</p>
+                        </div>
+                        <div class="fee-box">
+                            <span>Professional Fee: <strong>Rs. 600</strong></span>
+                            <span>Platform: <strong>Rs. 100</strong></span>
+                        </div>
+                        <a href="#attestation-request" class="btn btn-primary btn-block select-pro-btn"
+                            data-pro="Adv. Ayesha Siddiqui" data-fee="600">Request Service</a>
+                    </article>
+
+                    <article class="card pro-card" id="pendingProCard">
+                        <div class="pro-header">
+                            <div class="pro-identity">
+                                <span class="pro-avatar avatar-amber" aria-hidden="true">MU</span>
+                                <div>
+                                    <h3>Muhammad Usman</h3>
+                                    <span class="pro-license">License: NTR-90412</span>
+                                </div>
+                            </div>
+                            <span class="badge-pending" id="pendingProBadge"><span aria-hidden="true">⏳</span> Under
+                                Review</span>
+                        </div>
+                        <div class="pro-details">
+                            <p><strong>Authority:</strong> Authorized Attestation Officer</p>
+                            <p><strong>Location:</strong> Mianwali City</p>
+                            <p><strong>Services:</strong> Educational Undertakings</p>
+                        </div>
+                        <div class="fee-box">
+                            <span>Professional Fee: <strong>Rs. 400</strong></span>
+                            <span>Platform: <strong>Rs. 100</strong></span>
+                        </div>
+                        <button type="button" class="btn btn-secondary btn-block select-pro-btn"
+                            id="pendingProActionBtn" data-pro="Muhammad Usman" data-fee="400" disabled>Awaiting
+                            Verification</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attestation Request & Tracking -->
+        <section id="attestation-request" class="section">
+            <div class="container workspace-grid">
+                <div class="card">
+                    <span class="section-eyebrow">Official Review</span>
+                    <h2>Request Professional Attestation</h2>
+                    <p>Submit your generated document for personal review, signature, or official stamp.</p>
+
+                    <form id="attestationForm" novalidate>
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="request-name">Your Full Name *</label>
+                                <input type="text" id="request-name" name="name" placeholder="Applicant name"
+                                    autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="request-email">Email Address *</label>
+                                <input type="email" id="request-email" name="email" placeholder="name@example.com"
+                                    autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="request-document">Document Type *</label>
+                                <select id="request-document" name="documentType" required>
+                                    <option value="">Select Document</option>
+                                    <option value="Affidavit">Affidavit</option>
+                                    <option value="Undertaking">Student Undertaking</option>
+                                    <option value="Declaration">Official Declaration</option>
+                                    <option value="Student Document">Scholarship / Student Document</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="request-professional">Verified Professional *</label>
+                                <select id="request-professional" name="professional" required>
+                                    <option value="" data-fee="0">Choose a Professional</option>
+                                    <option value="Adv. Tariq Mahmood" data-fee="500">Adv. Tariq Mahmood (Fee: Rs. 500)
+                                    </option>
+                                    <option value="Adv. Ayesha Siddiqui" data-fee="600">Adv. Ayesha Siddiqui (Fee: Rs.
+                                        600)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="charge-summary">
+                            <h4>Transparent Charge Breakdown</h4>
+                            <div class="charge-row">
+                                <span>Professional Attestation Fee:</span>
+                                <span id="displayProFee" class="mono-num">Rs. 0</span>
+                            </div>
+                            <div class="charge-row">
+                                <span>LegalEase Service Charge:</span>
+                                <span id="displayServiceFee" class="mono-num">Rs. 0</span>
+                            </div>
+                            <hr>
+                            <div class="charge-row total">
+                                <span>Total Payable:</span>
+                                <span id="displayTotalFee" class="mono-num">Rs. 0</span>
+                            </div>
+                        </div>
+
+
+                        <!-- PAYMENT SECTION: inserted into the attestation form -->
+                        <div class="payment-section">
+                            <h3>Payment Details</h3>
+                            <p class="payment-intro">Choose a payment method. Complete the transfer using the official account details shown below.</p>
+
+                            <div class="form-group">
+                                <label for="payment-method">Payment Method *</label>
+                                <select id="payment-method" name="paymentMethod" required>
+                                    <option value="">Choose Payment Method</option>
+                                    <option value="Easypaisa">Easypaisa</option>
+                                    <option value="JazzCash">JazzCash</option>
+                                    <option value="Bank Transfer">Bank Transfer</option>
+                                </select>
+                            </div>
+
+                            <div id="payment-instructions" class="payment-instructions" hidden aria-live="polite">
+                                <h4 id="payment-title">Payment Instructions</h4>
+                                <p id="payment-account-name"></p>
+                                <p id="payment-account-number"></p>
+                                <p id="payment-extra"></p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="transaction-reference">Transaction ID / Reference Number *</label>
+                                <input type="text" id="transaction-reference" name="transactionReference"
+                                    placeholder="Enter the transaction reference after payment" required>
+                            </div>
+
+                            <p class="payment-note">
+                                Payment is not confirmed automatically. The LegalEase administrator must verify the
+                                transaction before the request is approved.
+                            </p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="request-details">Additional Notes / Requirements</label>
+                            <textarea id="request-details" name="details" rows="2"
+                                placeholder="Specify urgent review, stamp paper type, or delivery preference..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Submit Attestation Request</button>
+                    </form>
+                </div>
+
+                <div id="request-tracking" class="card">
+                    <span class="section-eyebrow">Live Status</span>
+                    <h2>Track Your Request</h2>
+                    <p>Enter a Request ID or select a sample tracking ID below to inspect real-time progress.</p>
+
+                    <form id="trackingForm" class="inline-form" novalidate>
+                        <input type="text" id="request-id" name="requestId" class="mono-input" aria-label="Request ID"
+                            placeholder="e.g., LE-2026-101" required>
+                        <button type="submit" class="btn btn-primary">Track</button>
+                    </form>
+
+                    <div class="sample-ids-bar" aria-label="Quick sample tracking IDs">
+                        <span>Try ID:</span>
+                        <button type="button" class="chip-btn track-chip"
+                            data-track-id="LE-2026-101">LE-2026-101</button>
+                        <button type="button" class="chip-btn track-chip"
+                            data-track-id="LE-2026-102">LE-2026-102</button>
+                        <button type="button" class="chip-btn track-chip"
+                            data-track-id="LE-2026-103">LE-2026-103</button>
+                    </div>
+
+                    <div id="trackedRequestSummary" class="tracked-summary-box" aria-live="polite"></div>
+
+                    <ol class="status-timeline" id="trackingTimeline"></ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section bg-light">
+            <div class="container contact-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Support</span>
+                    <h2>Contact LegalEase</h2>
+                    <p>Have a question about document templates or lawyer verification? Reach out to the LegalEase team.
+                    </p>
+                </div>
+
+                <form id="contactForm" class="card contact-card" novalidate>
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name *</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Full name" autocomplete="name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email *</label>
+                            <input type="email" id="contact-email" name="email" placeholder="name@example.com"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Subject *</label>
+                        <input type="text" id="contact-subject" name="subject" placeholder="How can we help?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Message *</label>
+                        <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-brand">
+                    <span class="logo-mark" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3v18"></path>
+                            <path d="M5 7h14"></path>
+                            <path d="M3 13l2-6 2 6a2 2 0 0 1-4 0z"></path>
+                            <path d="M17 13l2-6 2 6a2 2 0 0 1-4 0z"></path>
+                            <path d="M8 21h8"></path>
+                        </svg>
+                    </span>
+                    <h3>LegalEase</h3>
+                </div>
+                <p>Making legal document preparation simple, free, and accessible for students and citizens.</p>
+                <p class="disclaimer-text">
+                    <strong>Responsible Use Disclaimer:</strong> LegalEase is not a law firm, notary, oath commissioner,
+                    or government authority. Attestation, signatures, and stamps are provided solely by verified,
+                    legally authorized professionals. Some departments may require physical stamp paper or in-person
+                    appearance.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#documents">Documents</a></li>
+                    <li><a href="#workspace">Generator</a></li>
+                    <li><a href="#professionals">Professionals</a></li>
+                    <li><a href="#request-tracking">Track Request</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Portal &amp; Project</h4>
+                <ul>
+                    <li><a href="#login" class="auth-jump-btn" data-auth-mode="loginPanel">Role Login</a></li>
+                    <li><a href="#login" class="auth-jump-btn" data-auth-mode="registerPanel">Create Account</a></li>
+                    <li><a href="#dashboards">Role Dashboards</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 LegalEase — Department of Computer Science, University of Mianwali. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+  <script>
+    // Display the relevant receiving-account instructions when a method is selected.
+    // Replace the sample account details below with your real LegalEase accounts.
+    document.addEventListener("DOMContentLoaded", function () {
+        const paymentAccounts = {
+            Easypaisa: {
+                name: "LegalEase Payment Account",
+                number: "ADD YOUR EASypaisa NUMBER",
+                extra: "Send the exact total shown above through Easypaisa."
+            },
+            JazzCash: {
+                name: "LegalEase Payment Account",
+                number: "ADD YOUR JAZZCASH NUMBER",
+                extra: "Send the exact total shown above through JazzCash."
+            },
+            "Bank Transfer": {
+                name: "LegalEase Payment Account",
+                number: "ADD YOUR BANK NAME AND IBAN",
+                extra: "Use the bank account details provided by LegalEase."
+            }
+        };
+
+        const methodSelect = document.getElementById("payment-method");
+        const instructions = document.getElementById("payment-instructions");
+
+        if (!methodSelect || !instructions) return;
+
+        methodSelect.addEventListener("change", function () {
+            const account = paymentAccounts[this.value];
+
+            if (!account) {
+                instructions.hidden = true;
+                return;
+            }
+
+            document.getElementById("payment-title").textContent =
+                this.value + " Payment Instructions";
+            document.getElementById("payment-account-name").textContent =
+                "Account Name: " + account.name;
+            document.getElementById("payment-account-number").textContent =
+                "Account / IBAN: " + account.number;
+            document.getElementById("payment-extra").textContent = account.extra;
+            instructions.hidden = false;
+        });
+    });
+  </script>
+
+  <script src="updated.js" defer></script>
+</body>
+
+</html>
